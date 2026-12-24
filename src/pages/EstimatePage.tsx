@@ -7,6 +7,7 @@
 import { Link } from 'react-router-dom';
 import { Navbar, Footer, usePageMeta } from '../components/site';
 import { EstimateForm } from '../components/EstimateForm';
+import { HomeSprinklerGuides } from '../components/HomeSprinklerGuides';
 
 const SCOPE_TEXT =
   'This estimate is for fire protection consulting and design, including ' +
@@ -75,6 +76,8 @@ export function EstimatePage() {
             </p>
           </div>
         </section>
+
+        <HomeSprinklerGuides />
       </main>
       <Footer />
     </div>
