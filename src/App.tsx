@@ -277,6 +277,19 @@ const Sectors = () => (
         See our project portfolio
         <ArrowRight className="w-4 h-4" aria-hidden="true" />
       </Link>
+
+      <p className="mt-6 text-sm text-slate-500">
+        Building a house? Read our Resiguard guide to{' '}
+        <a
+          href="https://www.resiguard.co.nz/home-fire-sprinklers"
+          target="_blank"
+          rel="noopener"
+          className="font-medium text-[#3e7d1c] underline underline-offset-2 hover:opacity-80"
+        >
+          home fire sprinklers in New Zealand
+        </a>
+        .
+      </p>
     </div>
   </section>
 );

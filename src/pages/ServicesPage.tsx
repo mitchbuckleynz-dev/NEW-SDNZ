@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ChevronRight } from 'lucide-react';
 import { Navbar, Footer, CtaBand, usePageMeta } from '../components/site';
+import { HomeSprinklerGuides } from '../components/HomeSprinklerGuides';
 import { DISCIPLINES, PROCESS_STAGES, SERVICES } from '../data/content';
 
 /** Also read at build time by the prerenderer — see scripts/prerender.mjs. */
@@ -166,6 +167,8 @@ export function ServicesPage() {
             </div>
           </div>
         </section>
+
+        <HomeSprinklerGuides />
 
         <CtaBand />
       </main>
